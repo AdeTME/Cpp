@@ -6,8 +6,9 @@
 
 //1. take input from user as string
 //2. string view, check the index and compare with the mirror index:
-//   in the palTest function, use a loop to count front(0) and back(-1) index of the input
-//3. Test to make sure no invalid inputs, upper and lowercases work, spaces and symbols are still palindromes
+//   in the palTest function, use a loop(int i=0) to count front(i) and back(length-1-i) index of the input
+//3. make the input all lower case...
+//4. Test to make sure no invalid inputs, spaces and symbols are still palindromes
 
 #include <iostream>
 #include <cctype>
@@ -17,7 +18,6 @@ std::string userInput();
 
 int palTest(std::string_view testSubject);
 
-std::string changeCase
 
 
 int main(){
