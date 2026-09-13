@@ -1,0 +1,45 @@
+#include <iostream>
+
+
+void fizz();
+
+void buzz();
+
+void FizzBuzz(int num);
+
+
+int main(){
+
+    for (int i = 1; i <= 100; i++){
+        if((!(i%3))||(!(i%5))){
+            FizzBuzz(i);
+        } else {
+            std::cout << i <<"\n";
+        }
+        
+    }
+
+    std::cout << "\n";
+
+    return 0;
+}
+
+void fizz(){
+    std::cout << "Fizz";
+}
+
+void buzz(){
+    std::cout << "Buzz";
+}
+
+
+void FizzBuzz(int num){
+
+    if(!(num % 3)){
+        fizz();
+    } 
+    if(!(num % 5)){
+        buzz();
+    }
+    std::cout << "\n";
+}
